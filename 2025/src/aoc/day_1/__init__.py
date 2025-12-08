@@ -53,8 +53,7 @@ def part_1() -> None:
     for movement in movements:
         safe.move(movement[0], movement[1])
 
-    print(f"Final Position: {safe.position}")
-    print(f"Number of Final Zeros: {safe.count_final_zeros()}")
+    print(f"Part 1 Answer: {safe.count_final_zeros()}")
 
 
 def part_2() -> None:
@@ -64,5 +63,4 @@ def part_2() -> None:
     for movement in movements:
         safe.move(movement[0], movement[1])
 
-    print(f"Final Position: {safe.position}")
-    print(f"Number of Passed Zeros: {safe.count_passed_zeros()}")
+    print(f"Part 2 Answer: {safe.count_passed_zeros()}")
