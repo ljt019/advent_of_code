@@ -46,7 +46,7 @@ export function part1(input: string): string | number {
 export function part2(input: string): string | number {
   const partIds = input.trim().split("\n").map(Number);
 
-  const partIdFrequency = new Map<number, number>();
+  const partIdFrequency = countIdFrequency(partIds);
 
   for (const partId of partIds) {
     partIdFrequency.set(partId, (partIdFrequency.get(partId) ?? 0) + 1);
