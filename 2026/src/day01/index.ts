@@ -48,10 +48,6 @@ export function part2(input: string): string | number {
 
   const partIdFrequency = countIdFrequency(partIds);
 
-  for (const partId of partIds) {
-    partIdFrequency.set(partId, (partIdFrequency.get(partId) ?? 0) + 1);
-  }
-
   let lowestSeenCount = [0, Infinity];
   let secondLowestSeenCount = [0, Infinity];
   let thirdLowestSeenCount = [0, Infinity];
